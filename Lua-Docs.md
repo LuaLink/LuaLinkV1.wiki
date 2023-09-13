@@ -309,25 +309,3 @@ The `PrintOverride` class provides an override for the `print` function to log m
    ```
 
 [Jump to Globals Set](#globals-set-in-every-script)
-
-### Lua Command Handler (`LuaCommandHandler`)
-
-The `LuaCommandHandler` class allows you to define custom command handlers for your Lua scripts.
-
-**Methods:**
-
-1. `execute(sender, commandLabel, args)`: Executes the custom command.
-   - Parameters:
-     - `sender` (object): The command sender (e.g., player or console).
-     - `commandLabel` (string): The label used to invoke the command.
-     - `args` (table): An array of command arguments.
-   - Returns: `true` if the command executed successfully; otherwise, `false`.
-
-2. `tabComplete(sender, alias, args)`: Handles tab completion for the custom command.
-   - Parameters:
-     - `sender` (object): The command sender (e.g., player or console).
-     - `alias` (string): The alias used to invoke the command.
-     - `args` (table): An array of command arguments.
-   - Returns: A list of tab completion suggestions.
-
-[Jump to Globals Set](#globals-set-in-every-script)
