@@ -172,6 +172,19 @@ The `LuaEnumWrapper` class provides access to various enums as Lua tables for us
 
 The `LuaScript` class represents a Lua script that can be executed within your LuaLink plugin. It provides callbacks for `onLoad`, `onEnable`, and `onDisable`, as well as methods for registering commands and event hooks.
 
+**Methods:**
+1. `getServer()`: Get the [Server](https://purpurmc.org/javadoc/org/bukkit/Server.html)
+   - Parameters:
+     - None
+   - Returns: The [Server](https://purpurmc.org/javadoc/org/bukkit/Server.html) instance
+   **Example:**
+   ```lua
+   -- Get the 'exampleAddon' and access its functions and tables
+
+
+   print(script.getServer().getBukkitVersion())
+   ```
+
 **Callbacks:**
 
 1. `onLoad(callback)`: Sets the callback function to be executed when the script is loaded.
