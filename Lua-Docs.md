@@ -305,9 +305,7 @@ The `PrintOverride` class provides an override for the `print` function to log m
    **Example:**
    ```lua
    -- Log a message using the overridden 'print' function
-   print("This message will
-
- be logged.")
+   print("This message will be logged using the INFO type.")
    ```
 
 [Jump to Globals Set](#globals-set-in-every-script)
