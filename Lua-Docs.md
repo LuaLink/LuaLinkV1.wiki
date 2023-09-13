@@ -1,7 +1,7 @@
 ### Globals Set In Every Script
 In your Lua scripts, you have access to the following global variables that are set in every script:
 
-- `script`: Represents the current Lua script.
+- `script`: Represents the current Lua script. [Read more](#lua-script-luascript)
 - `print`: Overrides the default `print` function to log messages to the plugin's logger.
 - `utils`: Provides utility functions. [Read more](#lua-utils-luautils)
 - `enums`: Provides access to various enums. [Read more](#lua-enum-wrapper-luaenumwrapper)
