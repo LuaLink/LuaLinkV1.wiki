@@ -1,3 +1,13 @@
+### Globals Set In Every Script
+In your Lua scripts, you have access to the following global variables that are set in every script:
+
+- `script`: Represents the current Lua script.
+- `print`: Overrides the default `print` function to log messages to the plugin's logger.
+- `utils`: Provides utility functions. [Read more](#lua-utils-luautils)
+- `enums`: Provides access to various enums. [Read more](#lua-enum-wrapper-luaenumwrapper)
+- `import`: Allows importing Java classes by name. [Read more](#lua-import-luaimport)
+- `addons`: Provides access to LuaLink addons. [Read more](#lua-addons-luaaddons)
+
 ### Lua Utils (`LuaUtils`)
 
 The `LuaUtils` class provides utility functions that can be accessed from Lua scripts using the `utils` global variable.
@@ -240,19 +250,6 @@ You can register event hooks in your script to listen for specific Bukkit events
        player:sendMessage("Welcome to the server, " .. player:getName() .. "!")
    end)
    ```
-
-**Globals Set:**
-
-In your Lua scripts, you have access to the following global variables that are set in every script:
-
-- `script`: Represents the current Lua script.
-- `print`: Overrides the default `print` function to log messages to the plugin's logger.
-- `utils`: Provides utility functions. [Read more](#lua-utils-luautils)
-- `enums`: Provides access to various enums. [Read more](#lua-enum-wrapper-luaenumwrapper)
-- `import`: Allows importing Java classes by name. [Read more](#lua-import-luaimport)
-- `addons`: Provides access to LuaLink addons. [Read more](#lua-addons-luaaddons)
-
-[Jump to Globals Set](#globals-set-in-every-script)
 
 ### Lua Logger (`LuaLogger`)
 
