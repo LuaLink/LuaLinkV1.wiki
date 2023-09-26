@@ -96,6 +96,19 @@ The `LuaUtils` class provides utility functions that can be accessed from Lua sc
    end, 40)  -- 40 ticks delay (2 seconds)
    ```
 
+7. `cancelTask(taskID)`: Cancels a currently running Bukkit task.
+   - Parameters:
+     - `taskID` (int): The BukkitTask ID
+
+   **Example:**
+   ```lua
+   -- Run a task asynchronously after a delay
+   local task = utils.runTaskLaterAsynchronously(function()
+       print("Delayed asynchronous task executed!")
+   end, 40)  -- 40 ticks delay (2 seconds)
+   utils.cancelTask(task.taskId)
+   ```
+
 [Jump to Globals Set](#globals-set-in-every-script)
 
 ### Lua Import (`LuaImport`)
