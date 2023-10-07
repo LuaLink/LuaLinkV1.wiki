@@ -1,3 +1,1 @@
-# **WIKI STILL A WORK IN PROGRESS**
-
-Welcome to the LuaLink wiki!
+# WIKI HAS BEEN MOVED TO https://github.com/LuaLink/LuaLink/blob/main/docs/home.md
